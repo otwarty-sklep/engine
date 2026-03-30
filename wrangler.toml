@@ -1,0 +1,8 @@
+name = "otwarty-sklep"
+main = "src/worker.js"
+compatibility_date = "2024-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "otwarty-sklep-shop"
+database_id = "local"
